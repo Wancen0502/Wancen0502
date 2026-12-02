@@ -47,17 +47,6 @@ A cross-platform mobile application delivering detailed mountain weather forecas
 
 ---
 
-### 📊 GitHub Activity
-
-<div align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=Wancen0502&show_icons=true&hide_border=true&bg_color=0D1513&title_color=A7DCCB&text_color=D4E5DF&icon_color=FFAC68"
-    alt="Wancen's GitHub Stats"
-    width="480"
-  />
-</div>
-
-
 ### 🌱 LeetCode Journey
 
 <div align="center">
